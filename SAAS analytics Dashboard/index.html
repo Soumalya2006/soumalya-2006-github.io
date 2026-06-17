@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexDash | SaaS Analytics</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <span class="icon">⚡</span> NexDash
+            </div>
+            <ul class="sidebar-nav">
+                <li class="active"><a href="#">📊 Overview</a></li>
+                <li><a href="#">👥 Customers</a></li>
+                <li><a href="#">💰 Revenue</a></li>
+                <li><a href="#">📈 Analytics</a></li>
+                <li><a href="#">⚙️ Settings</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <a href="#">🚪 Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="topbar">
+                <div class="search-box">
+                    <span>🔍</span>
+                    <input type="text" placeholder="Search data, reports...">
+                </div>
+                <div class="user-profile">
+                    <span class="notification">🔔</span>
+                    <div class="avatar">Admin</div>
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+                <div class="page-header">
+                    <h1>Dashboard Overview</h1>
+                    <p>Welcome back! Here's what's happening today.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon purple">👥</div>
+                        <div class="stat-info">
+                            <p>Total Users</p>
+                            <h3>24,592</h3>
+                            <span class="trend positive">↑ 12.5%</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green">💰</div>
+                        <div class="stat-info">
+                            <p>Monthly Revenue</p>
+                            <h3>$84,320</h3>
+                            <span class="trend positive">↑ 8.2%</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon blue">⏱️</div>
+                        <div class="stat-info">
+                            <p>Active Sessions</p>
+                            <h3>1,204</h3>
+                            <span class="trend negative">↓ 2.1%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <h2>Recent Transactions</h2>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Transaction ID</th>
+                                <th>Customer</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#TRX-8924</td>
+                                <td>Alex Johnson</td>
+                                <td>Oct 24, 2026</td>
+                                <td>$120.00</td>
+                                <td><span class="badge success">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>#TRX-8923</td>
+                                <td>Sarah Williams</td>
+                                <td>Oct 24, 2026</td>
+                                <td>$340.50</td>
+                                <td><span class="badge pending">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td>#TRX-8922</td>
+                                <td>Michael Chen</td>
+                                <td>Oct 23, 2026</td>
+                                <td>$89.99</td>
+                                <td><span class="badge success">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>#TRX-8921</td>
+                                <td>Emma Davis</td>
+                                <td>Oct 23, 2026</td>
+                                <td>$1,200.00</td>
+                                <td><span class="badge failed">Failed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
